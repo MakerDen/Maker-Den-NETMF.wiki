@@ -4,4 +4,4 @@ For Lab Documentation see https://github.com/MakerDen/IoT-Maker-Den-NETMF/tree/m
 
 Maker Den IoT Framework Architecture
 
-![Maker Den IoT Framework Architecture](http://1drv.ms/1Gn1mqP)
+![Maker Den IoT Framework Architecture](https://onedrive.live.com/redir?resid=A7E9A57D09C9AC3F!108847&authkey=!ABcUfOeKOVhmIn8&v=3&ithint=photo%2cpng)
