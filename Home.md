@@ -1,0 +1,7 @@
+Welcome to the IoT-Maker-Den-NETMF wiki!
+
+For Lab Documentation see https://github.com/MakerDen/IoT-Maker-Den-NETMF/tree/master/MakerDen/Lab%20Code
+
+Maker Den IoT Framework Architecture
+
+![](http://1drv.ms/1Gn1mqP)
