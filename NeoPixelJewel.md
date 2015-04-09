@@ -16,7 +16,7 @@ Ideally you should solder the wires to the back of the Jewel otherwise ensure th
 
 If you have been following the Maker Den Lab Guide then ensure
 
-1. StartNetworkServices("**your device id**", **true**, "**your email address**");
+1. StartNetworkServices("**device id**", **true**, "**network id**");
 2. After the StartNetworkServices and before the first using statement add
 	- **using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))**
 3. When you've updated your code then it should look similar to the code below.
@@ -47,7 +47,7 @@ Your Program.cs file in the MakerDen project should look similar to this code.
                 public static void Main() {
                     // main code marker
 
-                    StartNetworkServices("emul", true, "your email address");
+                    StartNetworkServices("emul", true, "network identifier");
 
                     using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))
                     using (SensorTemp temp = new SensorTemp(Pins.GPIO_PIN_D8, 10000, "temp01"))
