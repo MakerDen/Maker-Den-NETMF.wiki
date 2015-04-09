@@ -1,5 +1,5 @@
 
-![](~/NetduinoNeoPixelWiring.jpg)
+![](https://github.com/MakerDen/IoT-Maker-Den-NETMF/wiki/NetduinoNeoPixelWiring.jpg)
 
 
 
