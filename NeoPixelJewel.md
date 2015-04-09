@@ -9,11 +9,19 @@ Follow the wiring diagram below.
 ![](https://github.com/MakerDen/IoT-Maker-Den-NETMF/wiki/NetduinoNeoPixelWiring.jpg)
 
 
-Next ensure you have the latest build of the Maker Den project from Github.  After the StartNetworkServices and before the first using statement add
+Next ensure you have the latest build of the Maker Den project from Github.
 
-**using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))**
+If you have been following the Maker Den Lab Guide then ensure
 
-When this updated code is deployed to the Netduino it will play a series of colour patterns and will also check if any commands have been sent to the Jewel.
+1. StartNetworkServices("**your device id**", **true**, "**your email address**");
+2. After the StartNetworkServices and before the first using statement add
+	- **using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))**
+3. When you've updated your code then it should look similar to the code below
+4. Deploy your code to the Netduino
+5. Give it 30 seconds to connect to the Internet and then the NeoPixel Jewel will light up with colour patterns.  Feel free to create your own patterns in the **NeoPixelJewelRun.cs** found in the Coatsy.MicroFramework project under \NeoPixel\Jewel.
+
+
+Your Program.cs file in the MakerDen project should look similar to this code.
 
 
         using Coatsy.Netduino.NeoPixel.Jewel;
@@ -33,7 +41,7 @@ When this updated code is deployed to the Netduino it will play a series of colo
 
                     StartNetworkServices("emul", true, "your email address");
 
-                    <b>using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))</b>
+                    using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))
                     using (SensorTemp temp = new SensorTemp(Pins.GPIO_PIN_D8, 10000, "temp01"))
                     using (SensorLight light = new SensorLight(AnalogChannels.ANALOG_PIN_A0, 1000, "light01"))
                     using (rgb = new RgbLed(Pins.GPIO_PIN_D3, Pins.GPIO_PIN_D5, Pins.GPIO_PIN_D6, "rgb01")) {
