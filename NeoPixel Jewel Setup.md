@@ -1,7 +1,7 @@
 #NeoPixel Wiring Instructions
 
 
-The IoT Solution Accelerator also includes a comprehensive library to drive and control NeoPixel strips, rings, grids and jewels.  There is also support for chaining multiple [NeoPixel Grids](http://www.adafruit.com/products/1487) together and treating as one wide panel.  Below is the code to drive a Happy Birthday message to three daisy chained 8x8 NeoPixel NeoMatrix Grids.  
+The IoT Solution Accelerator also includes a comprehensive library to drive and control NeoPixel strips, rings, grids and jewels.  There is also support for chaining multiple [NeoPixel Grids](http://www.adafruit.com/products/1487) together and treating as one wide panel.  
 
 
 
@@ -78,7 +78,7 @@ The safest way is to power a string of NeoPixels seperately.  Follow this Arduin
 
 ![connecting a NeoPixel to an Arduino](https://learn.adafruit.com/system/assets/assets/000/017/479/large1024/leds_basic2.png?1403026653).
 
-
+Below is a code example of driving a Happy Birthday message across three daisy chained 8x8 NeoPixel NeoMatrix Grids.  
 
 	// program.cs    
 	using Coatsy.Netduino.NeoPixel;
