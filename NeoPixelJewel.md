@@ -12,7 +12,7 @@ Ideally you should solder the wires to the back of the Jewel otherwise ensure th
 
 ##Maker Den Project
 
-**Next ensure you have the latest build of the Maker Den project from Github.**
+**Next ensure you have the latest version of the Maker Den project from Github.  Either resync your clone or Download ZIP**
 
 If you have been following the Maker Den Lab Guide then ensure
 
