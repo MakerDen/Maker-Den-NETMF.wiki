@@ -1,5 +1,5 @@
-#Netduino Plus 2 and NeoPixel Wiring Instructions
-# <a name="NeoPixel"></a>NeoPixels and Netduino
+#NeoPixel Wiring Instructions
+# <a name="NeoPixel"></a>Netduino Plus 2 and NeoPixels
 
 The IoT Solution Accelerator also includes a comprehensive library to drive and control NeoPixel strips, rings, grids and jewels.  There is also support for chaining multiple [NeoPixel Grids](http://www.adafruit.com/products/1487) together and treating as one wide panel.  Below is the code to drive a Happy Birthday message to three daisy chained 8x8 NeoPixel NeoMatrix Grids.  
 
