@@ -1,7 +1,19 @@
+To connect a NeoPixel Jewel to the Netduino follow the wiring information below.
+
+Ideally you should solder the wires to the back of the Jewel otherwise ensure there is good contact and use some sticky tape on the back of the Jewel to hold the wires in place.  **It's really important to ensure no wires poking out the front of the Jewel are touching and shorting out the circuit**.
+
+Follow the wiring diagram below.
+
+
 
 ![](https://github.com/MakerDen/IoT-Maker-Den-NETMF/wiki/NetduinoNeoPixelWiring.jpg)
 
 
+Next ensure you have the latest build of the Maker Den project from Github.  After the StartNetworkServices and before the first using statement add
+
+**using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))**
+
+When this updated code is deployed to the Netduino it will play a series of colour patterns and will also check if any commands have been sent to the Jewel.
 
 
         using Coatsy.Netduino.NeoPixel.Jewel;
@@ -21,7 +33,7 @@
 
                     StartNetworkServices("emul", true, "your email address");
 
-                    using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))
+                    <b>using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))</b>
                     using (SensorTemp temp = new SensorTemp(Pins.GPIO_PIN_D8, 10000, "temp01"))
                     using (SensorLight light = new SensorLight(AnalogChannels.ANALOG_PIN_A0, 1000, "light01"))
                     using (rgb = new RgbLed(Pins.GPIO_PIN_D3, Pins.GPIO_PIN_D5, Pins.GPIO_PIN_D6, "rgb01")) {
