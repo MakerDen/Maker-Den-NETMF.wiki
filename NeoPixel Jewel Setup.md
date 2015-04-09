@@ -1,11 +1,11 @@
 #NeoPixel Wiring Instructions
-# <a name="NeoPixel"></a>Netduino Plus 2 and NeoPixels
+
 
 The IoT Solution Accelerator also includes a comprehensive library to drive and control NeoPixel strips, rings, grids and jewels.  There is also support for chaining multiple [NeoPixel Grids](http://www.adafruit.com/products/1487) together and treating as one wide panel.  Below is the code to drive a Happy Birthday message to three daisy chained 8x8 NeoPixel NeoMatrix Grids.  
 
 
 
-### Wiring up a NeoPixel Jewel
+### Netduino Plus 2 and NeoPixels
 
 Ideally you should solder the wires to the back of the Jewel otherwise ensure there is good electrical contact and use some sticky tape on the back of the Jewel to hold the wires in place.  **It's really important to ensure no wires poking out the front of the Jewel are touching and shorting out the circuit**.
 
