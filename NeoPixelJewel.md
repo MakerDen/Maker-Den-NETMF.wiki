@@ -1,25 +1,30 @@
+#Netduino and NeoPixel Jewel Wiring Instructions
+
 To connect a NeoPixel Jewel to the Netduino follow the wiring information below.
 
-Ideally you should solder the wires to the back of the Jewel otherwise ensure there is good contact and use some sticky tape on the back of the Jewel to hold the wires in place.  **It's really important to ensure no wires poking out the front of the Jewel are touching and shorting out the circuit**.
+Ideally you should solder the wires to the back of the Jewel otherwise ensure there is good electrical contact and use some sticky tape on the back of the Jewel to hold the wires in place.  **It's really important to ensure no wires poking out the front of the Jewel are touching and shorting out the circuit**.
 
-Follow the wiring diagram below.
+### Wiring Diagram
 
 
 
 ![](https://github.com/MakerDen/IoT-Maker-Den-NETMF/wiki/NetduinoNeoPixelWiring.jpg)
 
+##Maker Den Project
 
-Next ensure you have the latest build of the Maker Den project from Github.
+**Next ensure you have the latest build of the Maker Den project from Github.**
 
 If you have been following the Maker Den Lab Guide then ensure
 
 1. StartNetworkServices("**your device id**", **true**, "**your email address**");
 2. After the StartNetworkServices and before the first using statement add
 	- **using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))**
-3. When you've updated your code then it should look similar to the code below
-4. Deploy your code to the Netduino
+3. When you've updated your code then it should look similar to the code below.
+4. Ensure the Netduino is connected to the PC using the USB cable and the Ethernet cable is plugged in to the Netduino and there is an active Internet connection.
+5. Deploy your code to the Netduino.
 5. Give it 30 seconds to connect to the Internet and then the NeoPixel Jewel will light up with colour patterns.  Feel free to create your own patterns in the **NeoPixelJewelRun.cs** found in the Coatsy.MicroFramework project under \NeoPixel\Jewel.
 
+### Program.cs
 
 Your Program.cs file in the MakerDen project should look similar to this code.
 
