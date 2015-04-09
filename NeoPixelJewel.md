@@ -1,4 +1,5 @@
 
+![](~/NetduinoNeoPixelWiring.jpg)
 
 
 
