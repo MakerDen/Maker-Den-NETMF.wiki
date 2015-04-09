@@ -24,6 +24,9 @@ If you have been following the Maker Den Lab Guide then ensure
 5. Deploy your code to the Netduino.
 5. Give it 30 seconds for the Netduino to restart and connect to the Internet and then the NeoPixel Jewel should light up with a series of colour patterns.  Feel free to create your own patterns in the **NeoPixelJewelRun.cs** found in the Coatsy.MicroFramework project under \NeoPixel\Jewel.
 
+
+<a href="https://www.youtube.com/embed/krNViqufGW4" target="_blank">Watch the Netudino Plus 2 and NeoPixel Jewel in action on YouTube</a>
+
 ### Program.cs
 
 Your Program.cs file in the MakerDen project should look similar to this code.
