@@ -1,6 +1,6 @@
 #Netduino and NeoPixel Jewel Wiring Instructions
 
-To connect a NeoPixel Jewel to the Netduino Plus 2 follow the wiring information below.
+To connect a NeoPixel Jewel to the Netduino 2 Plus follow the wiring information below.
 
 Ideally you should solder the wires to the back of the Jewel otherwise ensure there is good electrical contact and use some sticky tape on the back of the Jewel to hold the wires in place.  **It's really important to ensure no wires poking out the front of the Jewel are touching and shorting out the circuit**.
 
