@@ -47,7 +47,7 @@ Your Program.cs file in the MakerDen project should look similar to this code.
                 public static void Main() {
                     // main code marker
 
-                    StartNetworkServices("emul", true, "network identifier");
+                    StartNetworkServices("emul", true, "network id");
 
                     using (NeoPixelJewelRun jewel = new NeoPixelJewelRun("jewel"))
                     using (SensorTemp temp = new SensorTemp(Pins.GPIO_PIN_D8, 10000, "temp01"))
