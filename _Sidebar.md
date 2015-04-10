@@ -1,7 +1,7 @@
-###MINI LABS
+2. Labs
 
 
 
--  [Lab 1]()
-2. [Lab 2]()
-3. [Lab 3]()
+	-  [Lab 1]()
+	1. [Lab 2]()
+	1. [Lab 3]()
