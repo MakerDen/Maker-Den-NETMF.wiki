@@ -2,7 +2,7 @@
 
 The following parts are required for this lab.
 
-In Australia these parts were purchased from Little Bird Electronics.  Microsoft Australia has no affiliation with Little Bird Company Pty Ltd.  Equivalent parts can easily be purchase elsewhere on the web including [Tronix Labs](http://tronixlabs.com), Core Electronics, Robot Gear, Australian Robotics, eBay, plus others.
+In Australia these parts were purchased from Little Bird Electronics.  Microsoft Australia has no affiliation with Little Bird Company Pty Ltd.  Equivalent parts can easily be purchase elsewhere on the web including [RS Components](), [Tronix Labs](http://tronixlabs.com), Core Electronics, Robot Gear, Australian Robotics, eBay, plus others.
 
 1.	[Netduino Plus 2](http://littlebirdelectronics.com.au/products/netduino-plus-2)
 2.	[Breadboard Protoshield](http://littlebirdelectronics.com.au/products/arduino-prototyping-shield-1)
