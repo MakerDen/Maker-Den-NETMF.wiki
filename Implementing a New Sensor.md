@@ -1,4 +1,4 @@
-# Implementing a new Sensor
+## Implementing a new Sensor
 
 Be sure to check out the sensors and actuators that have been implemented in the Glovebox.Netduino project.  See the Sensors and Actuators folders, all the code is provided to help you understand how things work.
 
