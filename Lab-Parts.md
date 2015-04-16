@@ -12,6 +12,6 @@ In Australia these parts were purchased from [Little Bird Electronics](http://li
 6.	[1 x Temperature Sensor (DS18B20)](http://littlebirdelectronics.com.au/products/one-wire-digital-temperature-sensor-ds18b20)
 7.	Recommend a Resistor Kit or individual resistors
 	-	3 x 1k ohm resistors
-	-	1 x 10k ohm resistor
+	-	1 x 22k ohm resistor
 	-	1 x 4.7k ohm resistor
 
